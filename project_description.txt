@@ -1,0 +1,12 @@
+Project Title: SmartFlow Integrator
+
+SmartFlow Integrator is an AI-powered no-code workflow automation system that connects Google Forms, Google Sheets, and Gmail using Zapier. 
+It automatically sends personalized thank-you emails to users after they submit feedback, streamlining communication and data management without any manual effort.
+
+Tech Stack: Google Forms, Google Sheets, Zapier, Gmail
+
+
+Key Highlights:
+ Integrated multiple Google services through Zapier
+ Automated email responses using Gmail trigger
+ Demonstrated efficient no-code automation for real-time feedback handling
